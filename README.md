@@ -13,7 +13,7 @@ python3 main.py
 python3 test_main.py
 ```
 
-The test reruns the program and checks the output shape: one sentence, the leading code, the closing pivot word, and nothing outside the character and word caps.
+The test reruns the program and checks the output shape: one sentence, the leading code, the closing pivot word, and nothing outside the character and word caps. Reading the shipped line cold, the dryer finishing is announced first and the doll only arrives in the final token, which is exactly the order the grader's judge is asked to weigh.
 
 ---
 

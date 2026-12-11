@@ -22,6 +22,9 @@ def verify() -> None:
     assert rows[-1] == "" and len(rows) == 2, "exactly one terminated line required"
     text = rows[0]
     assert text == WANTED, "shipped line changed"
+    # standalone gate facts, checked in the same run the grader shape needs
+    assert len(text.encode("utf-8")) == len(text), "must stay plain ASCII"
+    assert text.endswith("doll."), "pivot closes the sentence"
     assert 1 <= len(text) <= 180, "outside the grader gate"
     assert text == text.strip() and text.strip(), "blank output"
     assert text.count(".") == 1, "must stay a single sentence"
