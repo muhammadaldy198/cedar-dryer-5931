@@ -53,6 +53,7 @@ def verify() -> None:
         assert stale not in text, f"stale fragment: {stale}"
     print(f"ok: {len(text)} chars, {len(tokens)} words, one sentence, pivot last")
     print(text)
+    assert text.startswith("DRY_COMPLETE:"), "completion code opens the line"
 
 
 if __name__ == "__main__":
